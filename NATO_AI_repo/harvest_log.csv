@@ -1,0 +1,35 @@
+﻿file,country,pages_fetched,failed,ai_pages,ai_pages_defence,ai_pages_dated_2021plus,year_min_ai,year_max_ai,top_hosts,source_types,pages_with_archive_capture_year,method,collection_date,notes
+harvest_Albania.rds,Albania,603,0,11,11,11,2024,2026,www.mod.gov.al (603),news: 546; press: 57,0,,,
+harvest_Belgium.rds,Belgium,520,0,10,10,10,2025,2026,www.mil.be (520),news (nl): 260; news (fr): 260,0,,,"site only has 2025-26 material; below cutoff, not enough data"
+harvest_Bulgaria.rds,Bulgaria,3967,132,33,33,28,2019,2026,www.mod.bg (3967),news: 3967,0,,,
+harvest_Canada.rds,Canada,1182,61,34,34,34,2021,2026,www.canada.ca (1182),news releases: 632; media advisories: 289; statements: 150; speeches: 41; readouts: 37; backgrounders: 33,1182,,,61 pages could not be fetched (not archived)
+harvest_Croatia.rds,Croatia,14070,0,30,30,22,2011,2026,www.morh.hr (14070),news: 14070,0,,,
+harvest_Czechia.rds,Czechia,4765,1,155,155,140,2018,2026,www.mo.gov.cz (4765),news: 4765,0,,,
+harvest_Denmark.rds,Denmark,2069,0,56,56,56,2021,2026,www.fmn.dk (2069),news: 2069,0,,,
+harvest_Estonia.rds,Estonia,3638,,37,37,30,2013,2026,kaitseministeerium.ee (3638),,0,,,
+harvest_Finland.rds,Finland,1243,32,20,20,20,2021,2026,www.defmin.fi (733); defmin.fi (510),news_old: 733; news_new: 510,1243,,,
+harvest_France.rds,France,1634,9,101,101,101,2022,2026,www.defense.gouv.fr (1634),actualites: 1634,1634,,,about one third of pages are real news pages; see methods note
+harvest_Germany.rds,Germany,3105,1,85,85,55,2018,2026,www.bmvg.de (3105),news: 2016; press: 1089,0,,,
+harvest_Greece.rds,Greece,2752,40,72,72,72,2022,2026,mod.mil.gr (2752),news_gr: 2752,2752,,,
+harvest_Hungary.rds,Hungary,16700,104,168,168,153,2007,2026,honvedelem.hu (16700),news: 16700,16700,,,
+harvest_Italy.rds,Italy,3988,,82,82,14,2023,2026,www.difesa.it (3988),,0,,,68 AI pages have no date; second map only
+harvest_Latvia.rds,Latvia,8727,1,46,46,40,2017,2026,www.mod.gov.lv (8727),news: 8727,0,,,
+harvest_Lithuania.rds,Lithuania,1805,10,25,25,25,2021,2026,kam.lt (1805),news_lt: 1805,1805,,,
+harvest_Luxembourg.rds,Luxembourg,295,0,9,9,9,2022,2026,gouvernement.lu (295),press: 295,0,,,earlier gouvernement.lu pull; superseded by LuxembourgDefence
+harvest_LuxembourgDefence.rds,LuxembourgDefence,353,0,11,11,11,2021,2026,defense.gouvernement.lu (353),defence_site_archive: 335; defence_site_live: 18,335,,,source is the defence directorate site (final Luxembourg figure)
+harvest_LuxembourgGov.rds,LuxembourgGov,4831,42,86,86,0,,,gouvernement.lu (4831),gov_communiques: 4831,4831,,,whole-government site; not used
+harvest_Montenegro.rds,Montenegro,5010,2,7,7,7,2023,2026,www.gov.me (5010),news: 5010,0,,,little before 2023; below cutoff
+harvest_Netherlands.rds,Netherlands,1154,,39,39,39,2024,2026,www.defensie.nl (1154),,0,,,
+harvest_North Macedonia.rds,North Macedonia,427,0,3,3,0,,,mod.gov.mk (427),news: 427,0,,,fewer than 10 AI pages
+harvest_NorthMacedoniaOld.rds,NorthMacedoniaOld,2108,7,1,1,1,2021,2021,www.mod.gov.mk (2108),news_old_site: 2108,2108,,,older site; merged into North Macedonia
+harvest_Norway.rds,Norway,809,0,11,11,11,2021,2026,www.regjeringen.no (809),news: 809,0,,,
+harvest_Poland.rds,Poland,2829,0,81,81,77,2019,2026,www.gov.pl (2829),news: 2829,0,,,
+harvest_Portugal.rds,Portugal,1052,9,10,10,10,2021,2024,www.defesa.gov.pt (1052),news: 610; news_fa: 442,1052,,,
+harvest_Romania.rds,Romania,2824,132,12,12,12,2022,2026,www.mapn.ro (2824),press: 2824,0,,,
+harvest_Slovakia.rds,Slovakia,3700,0,9,9,6,2019,2025,www.mosr.sk (3700),press archive: 3629; news_list: 63; search: 8,0,,,fewer than 10 AI pages dated 2021+
+harvest_Slovenia.rds,Slovenia,1110,3,31,31,31,2021,2026,www.gov.si (1110),news: 1110,0,,,
+harvest_Spain.rds,Spain,1290,0,52,52,52,2021,2026,www.defensa.gob.es (1290),press: 1290,0,,,
+harvest_Sweden.rds,Sweden,9236,,256,35,33,2018,2026,www.regeringen.se (9236),,0,,,filtered to defence-ministry pages with saved defence flag
+harvest_Turkey.rds,Turkey,1540,3,11,11,11,2021,2026,www.msb.gov.tr (1482); msb.gov.tr (58),news_archive: 1388; news_live: 152,1388,,,
+harvest_United Kingdom.rds,United Kingdom,1779,0,142,142,141,2000,2026,www.gov.uk (1779),news: 1779,0,,,
+harvest_United States.rds,United States,7591,6,589,589,543,2020,2026,www.defense.gov (6338); www.war.gov (1253),news: 3873; press: 3718,7591,,,
