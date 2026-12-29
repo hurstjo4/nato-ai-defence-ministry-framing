@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25761428.svg)](https://doi.org/10.5281/zenodo.25761428)
+
 # How NATO members publicly frame AI on their defence-ministry websites
 
 Code and shareable data for a descriptive study of how NATO members talk about
